@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nama": "Andi",
+        "ipk": 3.75
+    },
+    {
+        "id": 2,
+        "nama": "Bella",
+        "ipk": 3.5
+    },
+    {
+        "id": 3,
+        "nama": "Citra",
+        "ipk": 3.9
+    }
+]
